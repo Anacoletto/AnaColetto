@@ -15,11 +15,11 @@
 
 ### 👋 Sobre mim
 
-Estudante de **Engenharia de Software** (3º ano), focada na construção de aplicações bem estruturadas, escaláveis e orientadas a regras de negócio. Utilizo raciocínio lógico, modelagem de dados e boas práticas de documentação para transformar problemas reais em sistemas funcionais e fáceis de manter.
+Estudante de **Engenharia de Software** (2º ano), focada na construção de aplicações bem estruturadas, escaláveis e orientadas a regras de negócio. Utilizo raciocínio lógico, modelagem de dados e boas práticas de documentação para transformar problemas reais em sistemas funcionais e fáceis de manter.
 
-- 🔭 Desenvolvendo projetos práticos em **Java** (POO e regras de negócio) e **Python/FastAPI** (APIs e inteligência financeira)
+- 🔭 Desenvolvendo projetos práticos em **Java** (POO e regras de negócio), **Python/FastAPI** (APIs e inteligência financeira) e **Angular/TypeScript**
 - 🚀 Aprimorando conhecimentos em **IA aplicada com Java** (Bootcamp Itaú) e arquitetura de software
-- 🛠️ Base sólida em **lógica, bancos de dados relacionais (SQL), integração via APIs REST** e resolução estruturada de problemas
+- 🛠️ Base sólida em **lógica, bancos de dados relacionais (SQL), testes unitários e integração via APIs REST**
 - 🎯 Buscando oportunidade em **Engenharia de Software Júnior ou Estágio em Desenvolvimento**
 
 <br>
@@ -28,7 +28,7 @@ Estudante de **Engenharia de Software** (3º ano), focada na construção de apl
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,python,fastapi,c,js,ts,html,css,mysql,git,github,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=java,python,fastapi,angular,ts,js,c,html,css,mysql,git,github,vscode&theme=dark" />
 
 </div>
 
@@ -38,8 +38,8 @@ Estudante de **Engenharia de Software** (3º ano), focada na construção de apl
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Anacoletto&show_icons=true&theme=transparent&title_color=7F00FF&icon_color=C084FC&text_color=ffffff&hide_border=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anacoletto&layout=compact&theme=transparent&title_color=7F00FF&text_color=ffffff&hide_border=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Anacoletto&show_icons=true&theme=transparent&title_color=7F00FF&icon_color=C084FC&text_color=ffffff&hide_border=true&v=2" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anacoletto&layout=compact&theme=transparent&title_color=7F00FF&text_color=ffffff&hide_border=true&v=2" />
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Anacoletto&theme=transparent&hide_border=true&ring=7F00FF&fire=C084FC&currStreakLabel=7F00FF" />
 
@@ -52,16 +52,16 @@ Estudante de **Engenharia de Software** (3º ano), focada na construção de apl
 <div align="center">
 
 <a href="https://github.com/Anacoletto/smart-financial-system">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Anacoletto&repo=smart-financial-system&theme=transparent&title_color=7F00FF&text_color=ffffff&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Anacoletto&repo=smart-financial-system&theme=transparent&title_color=7F00FF&text_color=ffffff&hide_border=true&v=2" />
 </a>
 <a href="https://github.com/Anacoletto/banking-management-system">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=Anacoletto&repo=banking-management-system&theme=transparent&title_color=7F00FF&text_color=ffffff&hide_border=true" />
 </a>
-<a href="https://github.com/Anacoletto/library-management-system">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Anacoletto&repo=library-management-system&theme=transparent&title_color=7F00FF&text_color=ffffff&hide_border=true" />
+<a href="https://github.com/Anacoletto/kanban-task-flow">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Anacoletto&repo=kanban-task-flow&theme=transparent&title_color=7F00FF&text_color=ffffff&hide_border=true" />
 </a>
-<a href="https://github.com/Anacoletto/wedding-invitation">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Anacoletto&repo=wedding-invitation&theme=transparent&title_color=7F00FF&text_color=ffffff&hide_border=true" />
+<a href="https://github.com/Anacoletto/library-management-system">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Anacoletto&repo=library-management-system&theme=transparent&title_color=7F00FF&text_color=ffffff&hide_border=true&v=2" />
 </a>
 
 </div>
