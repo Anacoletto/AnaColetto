@@ -15,7 +15,7 @@
 
 ### 👋 Sobre mim
 
-Estudante de **Engenharia de Software** (3º ano), focada na construção de aplicações bem estruturadas, escaláveis e orientadas a regras de negócio. Uno raciocínio lógico, modelagem de dados e boas práticas de documentação para transformar problemas reais em sistemas funcionais e fáceis de manter.
+Estudante de **Engenharia de Software** (3º ano), focada na construção de aplicações bem estruturadas, escaláveis e orientadas a regras de negócio. Uso raciocínio lógico, modelagem de dados e boas práticas de documentação para transformar problemas reais em sistemas funcionais e fáceis de manter.
 
 - 🔭 Desenvolvendo projetos práticos em **Java** (POO e regras de negócio) e **Python/FastAPI** (APIs e inteligência financeira)
 - 🚀 Aprimorando conhecimentos em **IA aplicada com Java** (Bootcamp Itaú) e arquitetura de software
