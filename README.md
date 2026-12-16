@@ -15,7 +15,7 @@
 
 ### 👋 Sobre mim
 
-Estudante de **Engenharia de Software** (3º ano), focada na construção de aplicações bem estruturadas, escaláveis e orientadas a regras de negócio. Uso raciocínio lógico, modelagem de dados e boas práticas de documentação para transformar problemas reais em sistemas funcionais e fáceis de manter.
+Estudante de **Engenharia de Software** (3º ano), focada na construção de aplicações bem estruturadas, escaláveis e orientadas a regras de negócio. Utilizo raciocínio lógico, modelagem de dados e boas práticas de documentação para transformar problemas reais em sistemas funcionais e fáceis de manter.
 
 - 🔭 Desenvolvendo projetos práticos em **Java** (POO e regras de negócio) e **Python/FastAPI** (APIs e inteligência financeira)
 - 🚀 Aprimorando conhecimentos em **IA aplicada com Java** (Bootcamp Itaú) e arquitetura de software
@@ -54,14 +54,14 @@ Estudante de **Engenharia de Software** (3º ano), focada na construção de apl
 <a href="https://github.com/Anacoletto/smart-financial-system">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=Anacoletto&repo=smart-financial-system&theme=transparent&title_color=7F00FF&text_color=ffffff&hide_border=true" />
 </a>
-<a href="https://github.com/Anacoletto/[nome-do-repo-java]">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Anacoletto&repo=[nome-do-repo-java]&theme=transparent&title_color=7F00FF&text_color=ffffff&hide_border=true" />
+<a href="https://github.com/Anacoletto/banking-management-system">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Anacoletto&repo=banking-management-system&theme=transparent&title_color=7F00FF&text_color=ffffff&hide_border=true" />
 </a>
 <a href="https://github.com/Anacoletto/library-management-system">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=Anacoletto&repo=library-management-system&theme=transparent&title_color=7F00FF&text_color=ffffff&hide_border=true" />
 </a>
-<a href="https://github.com/Anacoletto/Convite-Virtual-de-Casamento">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Anacoletto&repo=Convite-Virtual-de-Casamento&theme=transparent&title_color=7F00FF&text_color=ffffff&hide_border=true" />
+<a href="https://github.com/Anacoletto/wedding-invitation">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Anacoletto&repo=wedding-invitation&theme=transparent&title_color=7F00FF&text_color=ffffff&hide_border=true" />
 </a>
 
 </div>
